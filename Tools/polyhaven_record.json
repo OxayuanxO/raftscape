@@ -1,0 +1,860 @@
+[
+ {
+  "id": "Lantern_01",
+  "kind": "model",
+  "name": "Lantern 01",
+  "authors": [
+   "Rajil Jose Macatangay"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Lantern_01"
+ },
+ {
+  "id": "wooden_lantern_01",
+  "kind": "model",
+  "name": "Wooden Lantern 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_lantern_01"
+ },
+ {
+  "id": "vintage_oil_lamp",
+  "kind": "model",
+  "name": "Vintage Oil Lamp",
+  "authors": [
+   "Monsta3D"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/vintage_oil_lamp"
+ },
+ {
+  "id": "seadogs_compass",
+  "kind": "model",
+  "name": "Seadogs Compass",
+  "authors": [
+   "Benny Weimer"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/seadogs_compass"
+ },
+ {
+  "id": "treasure_chest",
+  "kind": "model",
+  "name": "Treasure Chest",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/treasure_chest"
+ },
+ {
+  "id": "lifebuoy",
+  "kind": "model",
+  "name": "Lifebuoy",
+  "authors": [
+   "Hank Kaamura"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/lifebuoy"
+ },
+ {
+  "id": "barrel_stove",
+  "kind": "model",
+  "name": "Barrel Stove",
+  "authors": [
+   "MP"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/barrel_stove"
+ },
+ {
+  "id": "hatchet",
+  "kind": "model",
+  "name": "Hatchet",
+  "authors": [
+   "James Ray Cock",
+   "Ulan Cabanilla"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/hatchet"
+ },
+ {
+  "id": "wooden_axe",
+  "kind": "model",
+  "name": "Wooden Axe",
+  "authors": [
+   "Ulan Cabanilla"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_axe"
+ },
+ {
+  "id": "handsaw_wood",
+  "kind": "model",
+  "name": "Handsaw Wood",
+  "authors": [
+   "Konrad Szałankiewicz"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/handsaw_wood"
+ },
+ {
+  "id": "wooden_crate_01",
+  "kind": "model",
+  "name": "Wooden Crate 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_crate_01"
+ },
+ {
+  "id": "wooden_crate_02",
+  "kind": "model",
+  "name": "Wooden Crate 02",
+  "authors": [
+   "James Ray Cock",
+   "Jurita Burger"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_crate_02"
+ },
+ {
+  "id": "wine_barrel_01",
+  "kind": "model",
+  "name": "Wine Barrel 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wine_barrel_01"
+ },
+ {
+  "id": "Barrel_01",
+  "kind": "model",
+  "name": "Barrel_01",
+  "authors": [
+   "Jorge Camacho"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/Barrel_01"
+ },
+ {
+  "id": "barrel_03",
+  "kind": "model",
+  "name": "Barrel 03",
+  "authors": [
+   "Serhii Khromov"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/barrel_03"
+ },
+ {
+  "id": "wooden_bucket_01",
+  "kind": "model",
+  "name": "Wooden Bucket 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_bucket_01"
+ },
+ {
+  "id": "wooden_bucket_02",
+  "kind": "model",
+  "name": "Wooden Bucket 02",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_bucket_02"
+ },
+ {
+  "id": "metal_jerrycan",
+  "kind": "model",
+  "name": "Metal Jerrycan",
+  "authors": [
+   "Sean Buckley"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/metal_jerrycan"
+ },
+ {
+  "id": "plastic_jerrycan",
+  "kind": "model",
+  "name": "Plastic Jerrycan",
+  "authors": [
+   "Ulan Cabanilla"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/plastic_jerrycan"
+ },
+ {
+  "id": "vintage_binocular",
+  "kind": "model",
+  "name": "Vintage Binoculars",
+  "authors": [
+   "Luke"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/vintage_binocular"
+ },
+ {
+  "id": "planter_box_01",
+  "kind": "model",
+  "name": "Planter Box 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/planter_box_01"
+ },
+ {
+  "id": "planter_box_02",
+  "kind": "model",
+  "name": "Planter Box 02",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/planter_box_02"
+ },
+ {
+  "id": "watering_can_metal_01",
+  "kind": "model",
+  "name": "Watering Can Metal 01",
+  "authors": [
+   "Charles Nderitu"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/watering_can_metal_01"
+ },
+ {
+  "id": "book_encyclopedia_set_01",
+  "kind": "model",
+  "name": "Book Encyclopedia Set 01",
+  "authors": [
+   "John Malcolm"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/book_encyclopedia_set_01"
+ },
+ {
+  "id": "decorative_book_set_01",
+  "kind": "model",
+  "name": "Decorative Book Set 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/decorative_book_set_01"
+ },
+ {
+  "id": "postcard_set_01",
+  "kind": "model",
+  "name": "Postcard Set 01",
+  "authors": [
+   "James Ray Cock",
+   "Jurita Burger"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/postcard_set_01"
+ },
+ {
+  "id": "brass_pan_01",
+  "kind": "model",
+  "name": "Brass Pan 01",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/brass_pan_01"
+ },
+ {
+  "id": "brass_pot_01",
+  "kind": "model",
+  "name": "Brass Pot 01",
+  "authors": [
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/brass_pot_01"
+ },
+ {
+  "id": "fish_knife",
+  "kind": "model",
+  "name": "Fish Knife",
+  "authors": [
+   "Mateusz Sadek"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/fish_knife"
+ },
+ {
+  "id": "fishermans_hat",
+  "kind": "model",
+  "name": "Fishermans Hat",
+  "authors": [
+   "PierreB3D"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/fishermans_hat"
+ },
+ {
+  "id": "rubber_boots",
+  "kind": "model",
+  "name": "Rubber Boots",
+  "authors": [
+   "L"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rubber_boots"
+ },
+ {
+  "id": "wicker_basket_01",
+  "kind": "model",
+  "name": "Wicker Basket 01",
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wicker_basket_01"
+ },
+ {
+  "id": "wicker_basket_02",
+  "kind": "model",
+  "name": "Wicker Basket 02",
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wicker_basket_02"
+ },
+ {
+  "id": "bench_vice_01",
+  "kind": "model",
+  "name": "Bench Vice 01",
+  "authors": [
+   "Yann Kervran",
+   "Antanas Kep"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/bench_vice_01"
+ },
+ {
+  "id": "wooden_ladder_02",
+  "kind": "model",
+  "name": "Wooden Ladder 02",
+  "authors": [
+   "JN_3DPRINTINGNERD"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_ladder_02"
+ },
+ {
+  "id": "wooden_stool_01",
+  "kind": "model",
+  "name": "Wooden Stool 01",
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_stool_01"
+ },
+ {
+  "id": "small_wooden_table_01",
+  "kind": "model",
+  "name": "Small Wooden Table 01",
+  "authors": [
+   "Ulan Cabanilla"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/small_wooden_table_01"
+ },
+ {
+  "id": "jug_01",
+  "kind": "model",
+  "name": "Jug 01",
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/jug_01"
+ },
+ {
+  "id": "pot_enamel_01",
+  "kind": "model",
+  "name": "Pot Enamel 01",
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/pot_enamel_01"
+ },
+ {
+  "id": "standing_picture_frame_01",
+  "kind": "model",
+  "name": "Standing Picture Frame 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/standing_picture_frame_01"
+ },
+ {
+  "id": "wooden_hammer_01",
+  "kind": "model",
+  "name": "Wooden Hammer 01",
+  "authors": [
+   "James Ray Cock"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_hammer_01"
+ },
+ {
+  "id": "machete",
+  "kind": "model",
+  "name": "Machete",
+  "authors": [
+   "Ulan Cabanilla"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/machete"
+ },
+ {
+  "id": "wooden_table_02",
+  "kind": "model",
+  "name": "Wooden Table 02",
+  "authors": [
+   "Serhii Khromov"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wooden_table_02"
+ },
+ {
+  "id": "throw_pillows_01",
+  "kind": "model",
+  "name": "Throw Pillows 01",
+  "authors": [
+   "Serhii Khromov"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/throw_pillows_01"
+ },
+ {
+  "id": "modified_thermos",
+  "kind": "model",
+  "name": "Modified Thermos",
+  "authors": [
+   "Alex Weber"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/modified_thermos"
+ },
+ {
+  "id": "small_oil_can_01",
+  "kind": "model",
+  "name": "Small Oil Can 01",
+  "authors": [
+   "Raven van de Werken"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/small_oil_can_01"
+ },
+ {
+  "id": "binder_notebook",
+  "kind": "model",
+  "name": "Binder Notebook",
+  "authors": [
+   "DaDrood"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/binder_notebook"
+ },
+ {
+  "id": "weed_plant_02",
+  "kind": "model",
+  "name": "Weed Plant 02",
+  "authors": [
+   "Rob Tuytel",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/weed_plant_02"
+ },
+ {
+  "id": "nettle_plant",
+  "kind": "model",
+  "name": "Nettle Plant",
+  "authors": [
+   "Rob Tuytel",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/nettle_plant"
+ },
+ {
+  "id": "periwinkle_plant",
+  "kind": "model",
+  "name": "Periwinkle Plant",
+  "authors": [
+   "Amal Kumar"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/periwinkle_plant"
+ },
+ {
+  "id": "lambis_shell",
+  "kind": "model",
+  "name": "Lambis Shell",
+  "authors": [
+   "Kuutti Siitonen"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/lambis_shell"
+ },
+ {
+  "id": "metal_toolbox",
+  "kind": "model",
+  "name": "Metal Toolbox",
+  "authors": [
+   "Mateusz Sadek"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/metal_toolbox"
+ },
+ {
+  "id": "life_jacket",
+  "kind": "model",
+  "name": "Life Jacket",
+  "authors": [
+   "PierreB3D"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/life_jacket"
+ },
+ {
+  "id": "rusted_spade_01",
+  "kind": "model",
+  "name": "Rusted Spade 01",
+  "authors": [
+   "Blemonade"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rusted_spade_01"
+ },
+ {
+  "id": "trowel_01",
+  "kind": "model",
+  "name": "Trowel 01",
+  "authors": [
+   "Satyaki Mandal"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/trowel_01"
+ },
+ {
+  "id": "stone_fire_pit",
+  "kind": "model",
+  "name": "Stone Fire Pit",
+  "authors": [
+   "Sebastian Platen"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/stone_fire_pit"
+ },
+ {
+  "id": "weathered_planks",
+  "kind": "texture",
+  "name": "Weathered Planks",
+  "authors": [
+   "Dario Barresi",
+   "Dimitrios Savva"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/weathered_planks"
+ },
+ {
+  "id": "weathered_brown_planks",
+  "kind": "texture",
+  "name": "Weathered Brown Planks",
+  "authors": [
+   "Dimitrios Savva",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/weathered_brown_planks"
+ },
+ {
+  "id": "wood_planks_grey",
+  "kind": "texture",
+  "name": "Wood Planks Grey",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/wood_planks_grey"
+ },
+ {
+  "id": "old_planks_02",
+  "kind": "texture",
+  "name": "Old Planks 02",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/old_planks_02"
+ },
+ {
+  "id": "raw_plank_wall",
+  "kind": "texture",
+  "name": "Raw Plank Wall",
+  "authors": [
+   "Dimitrios Savva"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/raw_plank_wall"
+ },
+ {
+  "id": "rough_wood",
+  "kind": "texture",
+  "name": "Rough Wood",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rough_wood"
+ },
+ {
+  "id": "worn_planks",
+  "kind": "texture",
+  "name": "Worn Planks",
+  "authors": [
+   "Dimitrios Savva"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/worn_planks"
+ },
+ {
+  "id": "medieval_wood",
+  "kind": "texture",
+  "name": "Medieval Wood",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/medieval_wood"
+ },
+ {
+  "id": "bark_brown_02",
+  "kind": "texture",
+  "name": "Bark Brown 02",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/bark_brown_02"
+ },
+ {
+  "id": "pine_bark",
+  "kind": "texture",
+  "name": "Pine Bark",
+  "authors": [
+   "Dimitrios Savva"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/pine_bark"
+ },
+ {
+  "id": "bark_willow",
+  "kind": "texture",
+  "name": "Bark Willow",
+  "authors": [
+   "Dario Barresi",
+   "Dimitrios Savva"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/bark_willow"
+ },
+ {
+  "id": "corrugated_iron_02",
+  "kind": "texture",
+  "name": "Corrugated Iron 02",
+  "authors": [
+   "Jenelle van Heerden",
+   "Sergej Majboroda"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/corrugated_iron_02"
+ },
+ {
+  "id": "rusty_metal_02",
+  "kind": "texture",
+  "name": "Rusty Metal 02",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rusty_metal_02"
+ },
+ {
+  "id": "rust_coarse_01",
+  "kind": "texture",
+  "name": "Rust Coarse 01",
+  "authors": [
+   "Dimitrios Savva",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rust_coarse_01"
+ },
+ {
+  "id": "green_metal_rust",
+  "kind": "texture",
+  "name": "Green Metal Rust",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/green_metal_rust"
+ },
+ {
+  "id": "blue_metal_plate",
+  "kind": "texture",
+  "name": "Blue Metal Plate",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/blue_metal_plate"
+ },
+ {
+  "id": "rusty_painted_metal",
+  "kind": "texture",
+  "name": "Rusty Painted Metal",
+  "authors": [
+   "Amal Kumar"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rusty_painted_metal"
+ },
+ {
+  "id": "hessian_230",
+  "kind": "texture",
+  "name": "Hessian 230",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/hessian_230"
+ },
+ {
+  "id": "rough_linen",
+  "kind": "texture",
+  "name": "Rough Linen",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/rough_linen"
+ },
+ {
+  "id": "waffle_pique_cotton",
+  "kind": "texture",
+  "name": "Waffle Pique Cotton",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/waffle_pique_cotton"
+ },
+ {
+  "id": "knitted_fleece",
+  "kind": "texture",
+  "name": "Knitted Fleece",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/knitted_fleece"
+ },
+ {
+  "id": "gingham_check",
+  "kind": "texture",
+  "name": "Gingham Check",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/gingham_check"
+ },
+ {
+  "id": "poly_wool_herringbone",
+  "kind": "texture",
+  "name": "Poly Wool Herringbone",
+  "authors": [
+   "colormass",
+   "Rico Cilliers"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/poly_wool_herringbone"
+ },
+ {
+  "id": "brown_leather",
+  "kind": "texture",
+  "name": "Brown Leather",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/brown_leather"
+ },
+ {
+  "id": "farm_soil",
+  "kind": "texture",
+  "name": "Farm Soil",
+  "authors": [
+   "Amal Kumar"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/farm_soil"
+ },
+ {
+  "id": "thatch_roof_angled",
+  "kind": "texture",
+  "name": "Thatch Roof Angled",
+  "authors": [
+   "Rob Tuytel",
+   "Dimitrios Savva"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/thatch_roof_angled"
+ },
+ {
+  "id": "clay_plaster",
+  "kind": "texture",
+  "name": "Clay Plaster",
+  "authors": [
+   "Amal Kumar"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/clay_plaster"
+ },
+ {
+  "id": "castle_brick_02_red",
+  "kind": "texture",
+  "name": "Castle Brick 02 Red",
+  "authors": [
+   "Rob Tuytel"
+  ],
+  "license": "CC0 1.0",
+  "url": "https://polyhaven.com/a/castle_brick_02_red"
+ }
+]

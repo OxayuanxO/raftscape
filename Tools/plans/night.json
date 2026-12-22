@@ -1,0 +1,186 @@
+{
+"width": 1280,
+"height": 720,
+"steps": [
+{
+"name": "n1_bow_down",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-2.1,
+1.65,
+3.0
+],
+"rot": [
+30,
+318,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 3.0
+},
+{
+"name": "n2_out",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-8.5,
+2.4,
+8.5
+],
+"rot": [
+7,
+135,
+0
+],
+"world": true,
+"indoor": 0,
+"fov": 65,
+"wait": 1.0
+},
+{
+"name": "n3_awning",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-0.2,
+1.65,
+3.3
+],
+"rot": [
+8,
+178,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 1.0
+},
+{
+"name": "n4_room",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+0.45,
+1.6,
+-0.4
+],
+"rot": [
+12,
+160,
+0
+],
+"world": false,
+"indoor": 1,
+"fov": 65,
+"wait": 1.0
+},
+{
+"name": "n5_port",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-1.9,
+1.65,
+-3.1
+],
+"rot": [
+24,
+250,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 1.0
+},
+{
+"name": "n6_dusk",
+"hour": 18.8,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+0.55,
+1.65,
+1.4
+],
+"rot": [
+2,
+352,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 1.0
+},
+{
+"name": "n8_out_se",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+8,
+2.6,
+5
+],
+"rot": [
+9,
+240,
+0
+],
+"world": true,
+"indoor": 0,
+"fov": 65,
+"wait": 1.0
+},
+{
+"name": "n9_new_moon",
+"hour": 1,
+"weather": "Clear",
+"moonDays": 14.7,
+"pos": [
+-0.2,
+1.65,
+3.2
+],
+"rot": [
+-6,
+340,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 1.0
+},
+{
+"name": "nb_room2",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+2.2,
+1.5,
+-2.35
+],
+"rot": [
+8,
+318,
+0
+],
+"world": false,
+"indoor": 1,
+"fov": 65,
+"wait": 1.0
+}
+]
+}

@@ -1,0 +1,12 @@
+{ "width": 1600, "height": 900, "steps": [
+ { "name": "01_noon", "hour": 12.5, "weather": "Clear", "pos": [0,1.65,1.0], "rot": [4,0,0], "fov": 62, "wait": 5 },
+ { "name": "02_morning", "hour": 8.5, "weather": "Cloudy", "pos": [0,1.65,1.0], "rot": [2,40,0], "wait": 3 },
+ { "name": "03_sunset", "hour": 17.6, "weather": "Clear", "pos": [0,1.65,-1.0], "rot": [2,8,0], "wait": 3 },
+ { "name": "04_sundisk", "hour": 17.93, "weather": "Clear", "pos": [0,1.65,2.5], "rot": [0,14,0], "fov": 30, "wait": 3 },
+ { "name": "05_dusk", "hour": 18.6, "weather": "Clear", "pos": [0,1.65,-1.0], "rot": [-4,10,0], "fov": 62, "wait": 3 },
+ { "name": "06_night", "hour": 22.5, "weather": "Clear", "pos": [0,1.65,-1.0], "rot": [-12,190,0], "wait": 3 },
+ { "name": "07_dawn", "hour": 5.4, "weather": "Clear", "pos": [0,1.65,1.0], "rot": [-2,190,0], "wait": 3 },
+ { "name": "08_sunrise", "hour": 6.2, "weather": "Clear", "pos": [0,1.65,1.0], "rot": [0,192,0], "wait": 3 },
+ { "name": "09_storm", "hour": 14, "weather": "Storm", "pos": [0,1.65,-1.0], "rot": [2,20,0], "wait": 5 },
+ { "name": "10_side", "hour": 15.5, "weather": "Cloudy", "world": true, "pos": [9,2.6,9], "rot": [12,225,0], "wait": 3 }
+] }

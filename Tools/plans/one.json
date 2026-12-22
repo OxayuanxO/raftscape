@@ -1,0 +1,1 @@
+{"width":640,"height":360,"steps":[{"name":"d","hour":13,"weather":"Clear","pos":[-1.6,1.65,2.6],"rot":[10,150,0],"wait":1},{"name":"n","hour":21,"weather":"Rain","moonDays":0,"pos":[-1.6,1.65,2.6],"rot":[10,150,0],"wait":1}]}

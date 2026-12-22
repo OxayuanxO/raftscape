@@ -1,0 +1,14 @@
+{"width":1600,"height":900,"steps":[
+{"name":"u1_start","hour":16.75,"weather":"Clear","cmd":"player -0.55 2.2 0 4","wait":1.5},
+{"name":"u2_hint","cmd":"player -0.75 2.3 180 20;aim WaterBarrel","wait":1.0},
+{"name":"u3_time","cmd":"time","wait":1.0},
+{"name":"u4_settings","cmd":"closeui;settings","wait":1.0},
+{"name":"u5_bed","cmd":"closeui;player 1.2 -1.2 90 10;use Bed","wait":3.0},
+{"name":"u6_fish","hour":10,"cmd":"closeui;e;player -2.0 2.4 -75 14;aim Fishing","wait":2.0},
+{"name":"u7_use","cmd":"e","wait":2.5},
+{"name":"u8_scope","cmd":"player 0.6 2.6 10 5;use Telescope","wait":2.0},
+{"name":"u9_photo","hour":17.6,"cmd":"e;player -0.6 2.0 0 5;photo;photopose -7 2.6 7 135 8","wait":2.0},
+{"name":"v1_dof","cmd":"photopose -1.6 1.5 1.6 20 6;photodof 2.0 1","wait":2.0},
+{"name":"v2_after","cmd":"photoshot E_photo.png;photoexit","wait":2.0},
+{"name":"v3_roof","hour":9,"cmd":"roof 1.0 -0.7 0 12;audio;count","wait":2.0}
+]}

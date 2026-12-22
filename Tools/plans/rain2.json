@@ -1,0 +1,205 @@
+{
+"width": 1280,
+"height": 720,
+"steps": [
+{
+"name": "s1_rain_up",
+"hour": 13,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-1.6,
+1.65,
+2.6
+],
+"rot": [
+-18,
+20,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.2,
+"cmd": "curtain 0.01"
+},
+{
+"name": "s2_rain_sea",
+"hour": 13,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-2.4,
+1.65,
+1.4
+],
+"rot": [
+16,
+275,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.2,
+"cmd": ""
+},
+{
+"name": "s3_rain_hor",
+"hour": 13,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-1.6,
+1.65,
+3.2
+],
+"rot": [
+-6,
+60,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.2,
+"cmd": "curtain 0.01"
+},
+{
+"name": "s4_storm_up",
+"hour": 15,
+"weather": "Storm",
+"moonDays": 0,
+"pos": [
+-1.6,
+1.65,
+2.6
+],
+"rot": [
+-18,
+20,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.2,
+"cmd": "curtain 0.01"
+},
+{
+"name": "s5_storm",
+"hour": 15,
+"weather": "Storm",
+"moonDays": 0,
+"pos": [
+-1.6,
+1.65,
+3.2
+],
+"rot": [
+-4,
+60,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.2,
+"cmd": ""
+},
+{
+"name": "s6_strike_pre",
+"hour": 21,
+"weather": "Storm",
+"moonDays": 0,
+"pos": [
+-1.2,
+1.65,
+3.2
+],
+"rot": [
+-4,
+12,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.5,
+"noShot": true,
+"cmd": ""
+},
+{
+"name": "s6_strike",
+"hour": -1,
+"weather": "",
+"moonDays": -1,
+"pos": [
+-1.2,
+1.65,
+3.2
+],
+"rot": [
+-4,
+12,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 0.03,
+"cmd": "strike"
+},
+{
+"name": "s7_night",
+"hour": 21,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-1.6,
+1.65,
+2.6
+],
+"rot": [
+10,
+150,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.2,
+"cmd": ""
+},
+{
+"name": "s8_in",
+"hour": 13,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+1.5,
+1.55,
+-1.2
+],
+"rot": [
+2,
+262,
+0
+],
+"world": false,
+"indoor": 1,
+"fire": -1,
+"fov": 65,
+"wait": 2.2,
+"cmd": ""
+}
+]
+}

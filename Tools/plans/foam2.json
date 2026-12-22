@@ -1,0 +1,8 @@
+{"width":1600,"height":900,"steps":[
+{"name":"f1_storm_night","hour":22,"weather":"Storm","fire":1,"pos":[-0.6,1.65,3.2],"rot":[22,-20],"fov":60,"wait":7.0},
+{"name":"f2_storm_day","hour":14,"weather":"Storm","pos":[-0.6,1.65,3.2],"rot":[16,-20],"wait":5.0},
+{"name":"f3_storm_wide","pos":[-9,5,12],"rot":[18,140],"wait":1.0},
+{"name":"f4_windy","hour":10,"weather":"Windy","pos":[-0.6,1.65,3.2],"rot":[10,0],"wait":6.0},
+{"name":"f5_windy_wide","pos":[-9,5,12],"rot":[18,140],"wait":1.0},
+{"name":"f6_clear","hour":10,"weather":"Clear","pos":[-1.9,1.65,3.2],"rot":[38,-60],"wait":6.0}
+]}

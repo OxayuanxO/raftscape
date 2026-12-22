@@ -1,0 +1,16 @@
+{"width":1600,"height":900,"steps":[
+{"name":"p1_start","hour":16.75,"weather":"Clear","cmd":"player -0.55 2.2 0 4","wait":1.0},
+{"name":"p2_lamp","hour":22,"cmd":"lamp;player -1.9 2.4 200 12","wait":2.2,"fire":0},
+{"name":"p3_cabin_lamp","cmd":"player 0.9 -1.2 215 10","wait":1.6},
+{"name":"p4_seat","hour":17.5,"cmd":"lamp;player -0.6 2.0 0 5;use Seat","wait":2.4,"fire":0},
+{"name":"p5_hammock","hour":10,"cmd":"player -1.2 -2.7 180 10;use Hammock","wait":2.4},
+{"name":"p6_bed","cmd":"player 1.2 -1.2 90 10;use Bed","wait":2.6},
+{"name":"p7_roof","cmd":"roof 1.0 -0.7 0 12","wait":1.0},
+{"name":"p8_roofseat","cmd":"use RoofSeat","wait":2.2},
+{"name":"p9_scope","cmd":"player 0.6 2.6 10 5;use Telescope","wait":2.0},
+{"name":"q1_fish","cmd":"player -2.1 2.2 -75 12;use Fishing","wait":3.0},
+{"name":"q2_grill","cmd":"player -1.75 1.75 -130 28;fish 3;use Grill;use Grill;use Grill","wait":6.0},
+{"name":"q3_barrel","cmd":"player -0.75 2.1 180 48;use WaterBarrel","wait":0.8},
+{"name":"q4_plant","cmd":"player -1.7 -1.35 -95 42;use Planter","wait":0.9},
+{"name":"q5_dust","hour":8.6,"cmd":"player 0.4 -0.7 150 12;count","wait":3.0}
+]}

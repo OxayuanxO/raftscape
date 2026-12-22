@@ -1,0 +1,249 @@
+{
+"width": 1280,
+"height": 720,
+"steps": [
+{
+"name": "r1_deck",
+"hour": 13,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-1.6,
+1.65,
+2.6
+],
+"rot": [
+8,
+150,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 3.0,
+"cmd": ""
+},
+{
+"name": "r2_sea",
+"hour": 13,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-2.4,
+1.65,
+1.4
+],
+"rot": [
+16,
+275,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 0.6,
+"cmd": ""
+},
+{
+"name": "r3_awning",
+"hour": 13,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+0.9,
+1.6,
+0.7
+],
+"rot": [
+4,
+-8,
+0
+],
+"world": false,
+"indoor": 0.3,
+"fire": -1,
+"fov": 65,
+"wait": 0.8,
+"cmd": ""
+},
+{
+"name": "r4_inside",
+"hour": 13,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+1.5,
+1.55,
+-1.2
+],
+"rot": [
+2,
+262,
+0
+],
+"world": false,
+"indoor": 1,
+"fire": -1,
+"fov": 65,
+"wait": 1.2,
+"cmd": ""
+},
+{
+"name": "r5_storm",
+"hour": 15,
+"weather": "Storm",
+"moonDays": 0,
+"pos": [
+-1.2,
+1.65,
+3.0
+],
+"rot": [
+2,
+350,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 3.0,
+"cmd": ""
+},
+{
+"name": "r6_strike_pre",
+"hour": 21,
+"weather": "Storm",
+"moonDays": 0,
+"pos": [
+-1.2,
+1.65,
+3.0
+],
+"rot": [
+-4,
+12,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 3.0,
+"noShot": true,
+"cmd": ""
+},
+{
+"name": "r6_strike",
+"hour": -1,
+"weather": "",
+"moonDays": -1,
+"pos": [
+-1.2,
+1.65,
+3.0
+],
+"rot": [
+-4,
+12,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 0.03,
+"cmd": "strike"
+},
+{
+"name": "r7_curtain",
+"hour": 15,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-1.2,
+1.65,
+3.0
+],
+"rot": [
+-1,
+205,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.0,
+"cmd": "curtain 0.35"
+},
+{
+"name": "r8_bow",
+"hour": 16.6,
+"weather": "AfterRain",
+"moonDays": 0,
+"pos": [
+1.6,
+1.65,
+-3.2
+],
+"rot": [
+-9,
+182,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 2.5,
+"cmd": ""
+},
+{
+"name": "r9_night",
+"hour": 21,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-1.6,
+1.65,
+2.6
+],
+"rot": [
+10,
+150,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 3.0,
+"cmd": ""
+},
+{
+"name": "r10_rafts",
+"hour": 14,
+"weather": "Rain",
+"moonDays": 0,
+"pos": [
+-9,
+3.2,
+7
+],
+"rot": [
+10,
+132,
+0
+],
+"world": true,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 0.6,
+"cmd": ""
+}
+]
+}

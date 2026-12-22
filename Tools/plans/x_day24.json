@@ -1,0 +1,1 @@
+{"width": 1280, "height": 720, "steps": [{"name": "day", "hour": 5.0, "weather": "Clear", "quality": "Medium", "aa": "SMAA", "speed": 1, "cmd": "player -0.6 2.4 20 3", "wait": 2.0, "record": 1470, "shotEvery": 60, "noShot": true}]}

@@ -1,0 +1,174 @@
+{
+"width": 1280,
+"height": 720,
+"steps": [
+{
+"name": "foam_day",
+"hour": 10,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-2.6,
+1.65,
+2.2
+],
+"rot": [
+42,
+300,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 5
+},
+{
+"name": "foam_out",
+"hour": 10,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-7,
+2.4,
+3
+],
+"rot": [
+16,
+120,
+0
+],
+"world": true,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 1.2
+},
+{
+"name": "foam_windy2",
+"hour": 14,
+"weather": "Windy",
+"moonDays": 0,
+"pos": [
+-7.5,
+2.8,
+6
+],
+"rot": [
+14,
+130,
+0
+],
+"world": true,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 3
+},
+{
+"name": "n1b_edge",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-2.6,
+1.65,
+1.2
+],
+"rot": [
+34,
+262,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 1.2
+},
+{
+"name": "n1b_off",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-2.6,
+1.65,
+1.2
+],
+"rot": [
+34,
+262,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": 0,
+"fov": 65,
+"wait": 1.2
+},
+{
+"name": "n1c_star",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+2.75,
+1.65,
+-0.2
+],
+"rot": [
+36,
+90,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": 1,
+"fov": 65,
+"wait": 1.2
+},
+{
+"name": "n2_bow",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-1,
+1.65,
+3.5
+],
+"rot": [
+24,
+2,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": 1,
+"fov": 65,
+"wait": 1.2
+},
+{
+"name": "n3_long",
+"hour": 20.5,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+2.2,
+1.65,
+3.4
+],
+"rot": [
+14,
+285,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": 1,
+"fov": 65,
+"wait": 1.2
+}
+]
+}

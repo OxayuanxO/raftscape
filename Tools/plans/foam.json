@@ -1,0 +1,111 @@
+{
+"width": 1280,
+"height": 720,
+"steps": [
+{
+"name": "foam_day",
+"hour": 10,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-2.6,
+1.65,
+2.2
+],
+"rot": [
+42,
+300,
+0
+],
+"world": false,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 8
+},
+{
+"name": "foam_out",
+"hour": 10,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-7,
+2.4,
+3
+],
+"rot": [
+16,
+120,
+0
+],
+"world": true,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 0.3
+},
+{
+"name": "foam_top",
+"hour": 10,
+"weather": "Clear",
+"moonDays": 0,
+"pos": [
+-6,
+9,
+5
+],
+"rot": [
+50,
+130,
+0
+],
+"world": true,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 0.3
+},
+{
+"name": "foam_windy2",
+"hour": 14,
+"weather": "Windy",
+"moonDays": 0,
+"pos": [
+-7.5,
+2.8,
+6
+],
+"rot": [
+14,
+130,
+0
+],
+"world": true,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 6
+},
+{
+"name": "storm_top",
+"hour": 14,
+"weather": "Storm",
+"moonDays": 0,
+"pos": [
+-6,
+9,
+5
+],
+"rot": [
+50,
+130,
+0
+],
+"world": true,
+"indoor": 0,
+"fire": -1,
+"fov": 65,
+"wait": 0.3
+}
+]
+}

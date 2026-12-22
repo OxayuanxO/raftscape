@@ -1,0 +1,16 @@
+step .7
+creak .8
+gull .8
+wings .5
+ui .6
+shutter .7
+reel .6
+sizzle .5
+thunder_near 1
+thunder_far .9
+splash .9
+rope .6
+window .7
+chest .7
+door_open .7
+door_close .8

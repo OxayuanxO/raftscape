@@ -1,0 +1,10 @@
+{"width":1600,"height":900,"steps":[
+{"name":"b1_perch","hour":9.5,"weather":"Clear","pos":[1.2,3.5,-1.0],"rot":[14,200],"fov":34,"cmd":"birds perch 5","wait":1.0},
+{"name":"b2_perch_close","pos":[-0.5,3.15,-1.9],"rot":[14,180],"fov":30,"wait":0.4},
+{"name":"b3_circle","hour":9.6,"pos":[-0.6,1.65,3.0],"rot":[-38,20],"fov":50,"cmd":"birds none;birds circle 8","wait":3.0},
+{"name":"b4_circle2","rot":[-30,120],"pos":[-0.6,1.65,3.0],"wait":2.0},
+{"name":"b5_skim","hour":10.2,"pos":[-0.6,1.65,3.6],"rot":[2,0],"fov":40,"cmd":"birds none;birds skim 4","wait":2.2},
+{"name":"b6_skim","pos":[-0.6,1.65,3.6],"rot":[2,25],"fov":40,"wait":1.6},
+{"name":"b7_dusk","hour":17.95,"pos":[-0.6,1.65,3.6],"rot":[-9,-14],"fov":44,"cmd":"birds none;birds flyby 8","wait":2.6},
+{"name":"b8_dive","hour":9.5,"pos":[-0.6,1.65,3.6],"rot":[2,0],"fov":50,"cmd":"birds none;birds dive","wait":1.35}
+]}

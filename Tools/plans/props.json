@@ -1,0 +1,291 @@
+{
+"width": 1280,
+"height": 720,
+"steps": [
+{
+"name": "a_out_ne",
+"hour": 15.5,
+"weather": "Clear",
+"pos": [
+7.5,
+2.6,
+7.5
+],
+"rot": [
+8,
+225,
+0
+],
+"world": true,
+"indoor": 0,
+"fov": 65,
+"wait": 3
+},
+{
+"name": "b_out_nw",
+"hour": 15.5,
+"weather": "Clear",
+"pos": [
+-7.5,
+2.6,
+7.5
+],
+"rot": [
+8,
+135,
+0
+],
+"world": true,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "c_out_se",
+"hour": 15.5,
+"weather": "Clear",
+"pos": [
+7.5,
+2.8,
+-7.5
+],
+"rot": [
+8,
+315,
+0
+],
+"world": true,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "d_out_sw",
+"hour": 15.5,
+"weather": "Clear",
+"pos": [
+-7.5,
+2.8,
+-7.5
+],
+"rot": [
+8,
+45,
+0
+],
+"world": true,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "e_bow",
+"hour": 15.5,
+"weather": "Clear",
+"pos": [
+-0.2,
+1.65,
+0.2
+],
+"rot": [
+18,
+0,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "f_back",
+"hour": 15.5,
+"weather": "Clear",
+"pos": [
+0.3,
+1.65,
+3.5
+],
+"rot": [
+12,
+185,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "g_port",
+"hour": 15.5,
+"weather": "Clear",
+"pos": [
+-1.2,
+1.65,
+2.9
+],
+"rot": [
+22,
+212,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "h_plant",
+"hour": 9.0,
+"weather": "Clear",
+"pos": [
+-1.3,
+1.65,
+-0.2
+],
+"rot": [
+28,
+215,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "i_hammock",
+"hour": 9.0,
+"weather": "Clear",
+"pos": [
+1.7,
+1.65,
+-2.9
+],
+"rot": [
+14,
+265,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "j_bench",
+"hour": 15.5,
+"weather": "Clear",
+"pos": [
+0.5,
+1.65,
+1.2
+],
+"rot": [
+26,
+100,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "k_room",
+"hour": 9.0,
+"weather": "Clear",
+"pos": [
+0.45,
+1.6,
+-0.4
+],
+"rot": [
+16,
+155,
+0
+],
+"world": false,
+"indoor": 0.8,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "l_room2",
+"hour": 9.0,
+"weather": "Clear",
+"pos": [
+2.2,
+1.5,
+-2.35
+],
+"rot": [
+8,
+318,
+0
+],
+"world": false,
+"indoor": 0.8,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "m_bed",
+"hour": 9.0,
+"weather": "Clear",
+"pos": [
+-0.05,
+1.6,
+-1.2
+],
+"rot": [
+20,
+95,
+0
+],
+"world": false,
+"indoor": 0.8,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "n_roof",
+"hour": 9.0,
+"weather": "Clear",
+"pos": [
+1.1,
+4.0,
+-2.2
+],
+"rot": [
+18,
+0,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+},
+{
+"name": "o_rack",
+"hour": 9.0,
+"weather": "Clear",
+"pos": [
+1.2,
+1.6,
+2.4
+],
+"rot": [
+8,
+95,
+0
+],
+"world": false,
+"indoor": 0,
+"fov": 65,
+"wait": 0.9
+}
+]
+}

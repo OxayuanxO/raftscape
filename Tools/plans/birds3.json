@@ -1,0 +1,8 @@
+{"width":1600,"height":900,"steps":[
+{"name":"e1_perch","hour":9.5,"weather":"Clear","cmd":"free;birds perch 6","pos":[-0.3,2.95,-1.7],"rot":[4,185],"fov":26,"wait":1.0},
+{"name":"e2_gull","fov":40,"cmd":"birds none;birds circle 8;birds cam 0 1.2 0.9 1.6","wait":2.2},
+{"name":"e3_alba","cmd":"birds none;birds skim 3;birds cam 1 2.0 1.1 2.6","wait":2.5},
+{"name":"e4_dusk","hour":17.9,"fov":30,"pos":[-0.6,1.65,3.6],"rot":[-9,-14],"cmd":"birds nocam;birds none;birds flyby 9","wait":2.6},
+{"name":"e5_dive","hour":9.5,"fov":50,"pos":[-0.6,1.65,3.6],"rot":[4,-10],"cmd":"birds none;birds dive","wait":1.6},
+{"name":"e6_dive2","fov":50,"pos":[-0.6,1.65,3.6],"rot":[4,-10],"wait":0.5}
+]}
